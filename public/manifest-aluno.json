@@ -1,0 +1,22 @@
+{
+  "name": "Minhas Notas - Escola de Líderes",
+  "short_name": "Minhas Notas",
+  "description": "Consulte suas notas, frequência e questionários",
+  "start_url": "/minhas-notas",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#2D6A2D",
+  "icons": [
+    {
+      "src": "/icons/icon-aluno-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    
+    {
+      "src": "/icons/icon-aluno-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
